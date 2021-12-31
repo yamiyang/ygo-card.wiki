@@ -1,6 +1,8 @@
 # ygo-card 文档
 
-<img src="https://img.shields.io/npm/v/ygo-card"/>
+<a href="https://www.npmjs.com/package/ygo-card">
+  <img src="https://img.shields.io/npm/v/ygo-card"/>
+</a>
 
 这是一个游戏王卡片渲染工具，你只需要在你的网站引入ygo-card，就可以轻松地渲染出标准的游戏王卡图！
 
@@ -27,12 +29,12 @@
 
 欢迎向我自荐你的基于ygo-card的作品，邮箱：ymssx@qq.com
 
-<img src="https://github.com/ymssx/ygo-card/blob/master/demo/幽鬼兔.jpg" width="16%" />
-<img src="https://github.com/ymssx/ygo-card/blob/master/demo/浮幽櫻.jpg" width="16%" />
-<img src="https://github.com/ymssx/ygo-card/blob/master/demo/灰流麗.jpg" width="16%" />
-<img src="https://github.com/ymssx/ygo-card/blob/master/demo/屋敷童.jpg" width="16%" />
-<img src="https://github.com/ymssx/ygo-card/blob/master/demo/儚無水木.jpg" width="16%" />
-<img src="https://github.com/ymssx/ygo-card/blob/master/demo/朔夜時雨.jpg" width="16%" />
+<img src="https://github.com/ymssx/ygo-card/blob/master/demo/幽鬼兔.jpg" width="16%" max-width="150" />
+<img src="https://github.com/ymssx/ygo-card/blob/master/demo/浮幽櫻.jpg" width="16%" max-width="150" />
+<img src="https://github.com/ymssx/ygo-card/blob/master/demo/灰流麗.jpg" width="16%" max-width="150" />
+<img src="https://github.com/ymssx/ygo-card/blob/master/demo/屋敷童.jpg" width="16%" max-width="150" />
+<img src="https://github.com/ymssx/ygo-card/blob/master/demo/儚無水木.jpg" width="16%" max-width="150" />
+<img src="https://github.com/ymssx/ygo-card/blob/master/demo/朔夜時雨.jpg" width="16%" max-width="150" />
 
 <br/>
 
@@ -154,11 +156,14 @@ interface CardData {
   lb_desc?: string;                      // pendulum describe
   lb_number?: number;                    // pendulum number
 }
-
-typeMap = { "tc": '通常', "xg": '效果', "ys": '儀式', "rh": '融合', "tt": '同調', "cl": '超量', "lb": '靈擺', "lj": '連接', "ec": '二重', "tz": '調整', "tm": '同盟', "tk": '卡通', "lh": '靈魂', "fz": '反轉', "ts": '特殊召喚', "zb": '裝備', "sg": '速攻', "cd": '場地', "fj": '反擊', "yx": '永續' }
 ```
 
+| tc | xg | ys | rh | tt | cl | lb | lj | ec | tz | tm | kt | lh | fz | ts | zb | sg | cd | fj | yx |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 通常  | 效果 | 儀式 | 融合 | 同調 | 超量 | 靈擺 | 連接 | 二重 | 調整 | 同盟 | 卡通 | 靈魂 | 反轉 | 特殊召喚 | 裝備 | 速攻 | 場地 | 反擊 | 永續 |
+
 #### ① 关于type2 | type3 | type4
+* 如果你的项目在使用Typescript，那么我们的自动补全提示会自动告诉你怎么填写这几项。
 * 描述卡片类型时，请一定在type2中反映出它是一张什么颜色的卡片，可选为 tc通常、xg效果、rh融合、ys仪式、cl超量、tt同调等
 * type3 - type4可描述为tz调整、ec二重、fz反转、tc通常、xg效果等
 * 默认使用拼音首字母描述，超过两个字的按前两个字处理，如“特殊召唤”为“ts”
@@ -192,7 +197,7 @@ const data = {
 
 这里收录了绝大多数游戏王卡图，不定期更新。
 
-<Link title="游戏王卡图库" url="https://gitee.com/ymssx/pics" img="https://gitee.com/ymssx/pics/raw/master/500/62015408.jpg" />
+<a href="https://gitee.com/ymssx/pics">游戏王卡图库</a>
 
 
 <a href="http://ocg.wiki/#21844576" target="blank"><img src="https://gitee.com/ymssx/pics/raw/master/500/21844576.jpg" height="120" /></a>
